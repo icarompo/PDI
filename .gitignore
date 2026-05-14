@@ -1,0 +1,26 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Arquivos de build e empacotamento
+build/
+dist/
+*.egg-info/
+
+# Artefatos locais do projeto
+resultados/
+
+# Configuracoes de editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Variaveis de ambiente
+.env
